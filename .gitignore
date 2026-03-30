@@ -1,0 +1,15 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets and archives
+*.zip
+*.tar
+*.gz
+
+# Model weights
+*.keras
+*.h5
+*.hdf5
+*.weights.h5
