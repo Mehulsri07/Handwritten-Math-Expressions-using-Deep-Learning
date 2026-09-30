@@ -1,0 +1,7 @@
+tensorflow>=2.12
+numpy
+scikit-learn
+Pillow
+matplotlib
+openpyxl
+kagglehub
